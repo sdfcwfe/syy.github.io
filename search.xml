@@ -38,6 +38,18 @@
 ]]></content>
   </entry>
   <entry>
+    <title>foc</title>
+    <url>/syy.github.io/2026/12/28/foc/</url>
+    <content><![CDATA[<p>在这里开始写正文……</p>
+]]></content>
+      <categories>
+        <category>嵌入式</category>
+      </categories>
+      <tags>
+        <tag>FOC</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>freertos</title>
     <url>/syy.github.io/2026/03/04/freertos/</url>
     <content><![CDATA[<h2 id="操作系统os">操作系统OS</h2>
@@ -1009,16 +1021,6 @@ TXD0的引脚接电平转换芯片,再出来到RST0接到串口座,串口线接�
       </tags>
   </entry>
   <entry>
-    <title>diary</title>
-    <url>/syy.github.io/diary/index.html</url>
-    <content><![CDATA[]]></content>
-  </entry>
-  <entry>
-    <title></title>
-    <url>/syy.github.io/css/custom.css</url>
-    <content><![CDATA[#site-info{text-align:center!important;width:100%;padding:0 10px;position:absolute;top:43%;left:50%;transform:translate(-50%,-50%);z-index:5}#site-title{font-size:8vw!important;font-family:'Noto Serif SC',serif!important;font-weight:900;letter-spacing:5px;line-height:1.2;margin:0;background:linear-gradient(to bottom,#e2e2e2 0,#fff9d1 50%,#fff 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(2px 4px 6px rgba(0,0,0,.3))}#site-subtitle{font-size:1.8rem!important;font-weight:400;margin-top:15px;display:block;color:#fff;text-shadow:1px 1px 5px rgba(0,0,0,.5)}@media screen and (max-width:768px){#site-title{font-size:3.5rem!important}#site-subtitle{font-size:1.2rem!important}}#content-inner{margin-top:20px!important;position:relative;z-index:10}#aside-sidebar .card-widget,.aside-list-item,.recent-post-item{border-radius:15px!important;box-shadow:0 5px 15px rgba(0,0,0,.05)!important;transition:all .3s ease!important;background:rgba(255,255,255,.8)!important;backdrop-filter:blur(10px)}body{background:#fdf5f6!important}#page-header.full_page::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.15);z-index:1}#subtitle{font-size:1.5rem!important;color:#fff5e6!important;text-shadow:1px 1px 5px rgba(0,0,0,.3);font-family:Quicksand,sans-serif;font-weight:500}.typed-cursor{color:#fda085!important;font-size:1.5rem!important}body,html{cursor:url('/syy.github.io/img/001.svg'),auto!important}#site-name,.aside-list-item,.card-widget,.recent-post-item,a,button,i{cursor:url('/syy.github.io/img/002.svg'),auto!important}#footer{background:0 0!important}#runtime-show,#voyager-show{color:#fff;font-size:13px;font-weight:700;text-shadow:1px 1px 2px rgba(0,0,0,.5);margin:5px 0}.ip-cloud{background:#fff;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;padding:10px 20px;color:#00dbde;font-weight:700}.card-author{padding:20px 10px!important;height:auto!important;display:flex!important;flex-direction:column!important;align-items:center!important}#custom-about-btn{background:linear-gradient(to right,#f6d365 0,#fda085 100%)!important;color:#fff!important;width:90%!important;text-align:center!important;padding:6px 0!important;border-radius:8px!important;text-decoration:none!important;display:flex!important;justify-content:center;align-items:center}.button--animated{margin-bottom:5px!important}]]></content>
-  </entry>
-  <entry>
     <title>个人介绍</title>
     <url>/syy.github.io/about/index.html</url>
     <content><![CDATA[<div style="text-align: center; padding: 40px 0;">
@@ -1053,19 +1055,39 @@ TXD0的引脚接电平转换芯片,再出来到RST0接到串口座,串口线接�
 ]]></content>
   </entry>
   <entry>
+    <title></title>
+    <url>/syy.github.io/css/custom.css</url>
+    <content><![CDATA[#site-info{text-align:center!important;width:100%;padding:0 10px;position:absolute;top:43%;left:50%;transform:translate(-50%,-50%);z-index:5}#site-title{font-size:8vw!important;font-family:'Noto Serif SC',serif!important;font-weight:900;letter-spacing:5px;line-height:1.2;margin:0;background:linear-gradient(to bottom,#e2e2e2 0,#fff9d1 50%,#fff 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(2px 4px 6px rgba(0,0,0,.3))}#site-subtitle{font-size:1.8rem!important;font-weight:400;margin-top:15px;display:block;color:#fff;text-shadow:1px 1px 5px rgba(0,0,0,.5)}@media screen and (max-width:768px){#site-title{font-size:3.5rem!important}#site-subtitle{font-size:1.2rem!important}}#content-inner{margin-top:20px!important;position:relative;z-index:10}#aside-sidebar .card-widget,.aside-list-item,.recent-post-item{border-radius:15px!important;box-shadow:0 5px 15px rgba(0,0,0,.05)!important;transition:all .3s ease!important;background:rgba(255,255,255,.8)!important;backdrop-filter:blur(10px)}body{background:#fdf5f6!important}#page-header.full_page::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.15);z-index:1}#subtitle{font-size:1.5rem!important;color:#fff5e6!important;text-shadow:1px 1px 5px rgba(0,0,0,.3);font-family:Quicksand,sans-serif;font-weight:500}.typed-cursor{color:#fda085!important;font-size:1.5rem!important}body,html{cursor:url('/syy.github.io/img/001.svg'),auto!important}#site-name,.aside-list-item,.card-widget,.recent-post-item,a,button,i{cursor:url('/syy.github.io/img/002.svg'),auto!important}#footer{background:0 0!important}#runtime-show,#voyager-show{color:#fff;font-size:13px;font-weight:700;text-shadow:1px 1px 2px rgba(0,0,0,.5);margin:5px 0}.ip-cloud{background:#fff;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;padding:10px 20px;color:#00dbde;font-weight:700}.card-author{padding:20px 10px!important;height:auto!important;display:flex!important;flex-direction:column!important;align-items:center!important}#custom-about-btn{background:linear-gradient(to right,#f6d365 0,#fda085 100%)!important;color:#fff!important;width:90%!important;text-align:center!important;padding:6px 0!important;border-radius:8px!important;text-decoration:none!important;display:flex!important;justify-content:center;align-items:center}.button--animated{margin-bottom:5px!important}]]></content>
+  </entry>
+  <entry>
     <title>分类</title>
     <url>/syy.github.io/categories/index.html</url>
     <content><![CDATA[]]></content>
   </entry>
   <entry>
     <title></title>
-    <url>/syy.github.io/js/click_card.js</url>
-    <content><![CDATA[function linkAuthorCard(){var t=document.querySelector(".card-author");t&&(t.style.cursor="pointer",t.onclick=function(){window.location.href="/syy.github.io/about/"})}document.addEventListener("DOMContentLoaded",linkAuthorCard),document.addEventListener("pjax:complete",linkAuthorCard);]]></content>
+    <url>/syy.github.io/css/dark-transition.css</url>
+    <content><![CDATA[::view-transition-new(root),::view-transition-old(root){animation:none;mix-blend-mode:normal}html[data-vt-mode=dark]::view-transition-old(root){z-index:1}html[data-vt-mode=dark]::view-transition-new(root){z-index:2;animation:theme-reveal-expand .6s cubic-bezier(.76,.32,.29,.99) both}html[data-vt-mode=light]::view-transition-old(root){z-index:2;animation:theme-reveal-collapse .6s cubic-bezier(.76,.32,.29,.99) both}html[data-vt-mode=light]::view-transition-new(root){z-index:1}@keyframes theme-reveal-expand{from{clip-path:circle(0px at var(--vt-x,50vw) var(--vt-y,50vh))}to{clip-path:circle(var(--vt-r,150vmax) at var(--vt-x,50vw) var(--vt-y,50vh))}}@keyframes theme-reveal-collapse{from{clip-path:circle(var(--vt-r,150vmax) at var(--vt-x,50vw) var(--vt-y,50vh))}to{clip-path:circle(0px at var(--vt-x,50vw) var(--vt-y,50vh))}}]]></content>
   </entry>
   <entry>
     <title>tag</title>
     <url>/syy.github.io/tags/index.html</url>
     <content><![CDATA[]]></content>
+  </entry>
+  <entry>
+    <title>diary</title>
+    <url>/syy.github.io/diary/index.html</url>
+    <content><![CDATA[]]></content>
+  </entry>
+  <entry>
+    <title></title>
+    <url>/syy.github.io/js/dark-transition.js</url>
+    <content><![CDATA[(()=>{var r=null;function w(e){var n;window.btf&&("dark"===e?(window.btf.activateDarkMode(),window.GLOBAL_CONFIG&&void 0!==window.GLOBAL_CONFIG.Snackbar&&window.btf.snackbarShow(window.GLOBAL_CONFIG.Snackbar.day_to_night)):(window.btf.activateLightMode(),window.GLOBAL_CONFIG&&void 0!==window.GLOBAL_CONFIG.Snackbar&&window.btf.snackbarShow(window.GLOBAL_CONFIG.Snackbar.night_to_day)),window.btf.saveToLocal.set("theme",e,2),n=window.globalFn&&window.globalFn.themeChange||{},Object.keys(n).forEach(function(t){"disqus"===t||"disqusjs"===t?setTimeout(function(){n[t](e)},300):n[t](e)}))}function e(t){t.preventDefault(),t.stopPropagation();var e,n,i="dark"===document.documentElement.getAttribute("data-theme")?"light":"dark",o=document.documentElement,a=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;function d(){r===n&&(r=null,o.removeAttribute("data-vt-mode"))}!document.startViewTransition||a?w(i):(r&&r.skipTransition(),t=(a=t).clientX,a=a.clientY,t||a||(a=(e=document.getElementById("darkmode"))?(t=(e=e.getBoundingClientRect()).left+e.width/2,e.top+e.height/2):(t=window.innerWidth/2,window.innerHeight/2)),e={x:t,y:a},t=Math.hypot(Math.max(e.x,window.innerWidth-e.x),Math.max(e.y,window.innerHeight-e.y)),o.style.setProperty("--vt-x",e.x+"px"),o.style.setProperty("--vt-y",e.y+"px"),o.style.setProperty("--vt-r",t+"px"),n=document.startViewTransition(function(){o.setAttribute("data-vt-mode",i),w(i)}),(r=n).finished.then(d,d))}document.addEventListener("click",function(t){t.target&&t.target.closest&&t.target.closest("#darkmode")&&e(t)},!0)})();]]></content>
+  </entry>
+  <entry>
+    <title></title>
+    <url>/syy.github.io/js/click_card.js</url>
+    <content><![CDATA[function linkAuthorCard(){var t=document.querySelector(".card-author");t&&(t.style.cursor="pointer",t.onclick=function(){window.location.href="/syy.github.io/about/"})}document.addEventListener("DOMContentLoaded",linkAuthorCard),document.addEventListener("pjax:complete",linkAuthorCard);]]></content>
   </entry>
   <entry>
     <title></title>
